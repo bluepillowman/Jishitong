@@ -4,6 +4,27 @@
 
 这是为同济大学学生设计的非官方个人学习工具。作者 [bluepillowman](https://github.com/bluepillowman)，[项目仓库](https://github.com/bluepillowman/Jishitong)。
 
+[下载 v0.3.0 测试版](https://github.com/bluepillowman/Jishitong/releases/tag/v0.3.0) · Windows x64 便携版 / Android APK / SHA-256 校验值
+
+> 公开测试包中的编程作业系统和文档作业系统使用占位地址。需要这两个校内入口时，请参照下方「公开源码的配置」设置实际地址后自行构建。Windows 版未签名，Android 版使用调试签名。
+
+## 界面演示
+
+以下截图来自离线演示，课程、作业和学生资料均为示例。手机视图由浏览器模拟。
+
+**分平台工作台**　红点标出新发现的作业。线下交付提醒显示在平台下方，也可以用「添加平台」接入其他课程网站。
+
+![工作台中的六个内置平台、两个自定义平台和纸质报告交付提醒](docs/screenshots/workbench.png)
+
+**作业清单与日历**　按截止时间查看线上和线下作业，点选日期可筛选当天的任务。
+
+![作业按截止时间排列，右侧日历标出有作业的日期](docs/screenshots/tasks.png)
+
+| 分题提交 | 线下提醒 | 账户资料 |
+|:---:|:---:|:---:|
+| ![选择题目对应的文件并检查大小](docs/screenshots/submission.png) | ![填写交付地点、接收人和提前提醒时间](docs/screenshots/offline.png) | ![查看保存在本机的示例学生资料](docs/screenshots/profile.png) |
+
+
 ## 工作台
 
 - 分平台工作台是首页，保留作业清单、截止日历和信息摘录。首次识别到可用作业时，平台卡片出现红点。打开红点列表可标为已读，已读不等于已交。
