@@ -1,0 +1,9 @@
+build/
+node_modules/
+*.apk
+*.keystore
+*.jks
+.env*
+*.log
+*.zip
+local.properties

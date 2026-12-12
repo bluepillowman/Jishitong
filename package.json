@@ -1,0 +1,15 @@
+{
+  "name": "jishitong",
+  "productName": "济事通",
+  "version": "0.3.0",
+  "private": true,
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "preview": "node preview.cjs",
+    "test": "node test.cjs && electron . --jst-test"
+  },
+  "devDependencies": {
+    "electron": "45.6.1"
+  }
+}
